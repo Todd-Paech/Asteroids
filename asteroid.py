@@ -9,7 +9,12 @@ class Asteroid(CircleShape):
         super().__init__(x, y, radius)
 
     def draw(self, screen: pygame.Surface):
-        pygame.draw.circle(screen, "white", self.position, self.radius, LINE_WIDTH)
+        if self.radius == 60:
+            pygame.draw.circle(screen, "red", self.position, self.radius, LINE_WIDTH)
+        elif self.radius == 40:
+            pygame.draw.circle(screen, "orange", self.position, self.radius, LINE_WIDTH)
+        elif self.radius == 20:
+            pygame.draw.circle(screen, "yellow", self.position, self.radius, LINE_WIDTH)
 
     def update(self, dt):
         self.position += self.velocity * dt

@@ -18,7 +18,7 @@ class Player(CircleShape):
         return [a, b, c]
 
     def draw(self, screen: pygame.Surface) -> None:
-        pygame.draw.polygon(screen, "white", self.triangle(), LINE_WIDTH)
+        pygame.draw.polygon(screen, "cornflowerblue", self.triangle(), LINE_WIDTH)
 
     def update(self, dt: float) -> None:
         keys = pygame.key.get_pressed()
